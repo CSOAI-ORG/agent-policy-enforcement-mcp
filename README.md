@@ -1,4 +1,3 @@
-[![MCP Scorecard: 78/100](https://img.shields.io/badge/proofof.ai-78%2F100-5b21b6)](https://proofof.ai/scorecard/agent-policy-enforcement-mcp.html)
 
 # Agent Policy Enforcement MCP
 
@@ -85,7 +84,6 @@ Part of the MEOK **A2a** pack — designed to work together as a fleet. Install 
 
 Full catalogue + Anthropic Registry verify links: [https://meok.ai](https://meok.ai)
 
-
 ## Protocol coverage + Universal PAYG
 
 This MCP is part of MEOK's 47-MCP fleet that bridges every active agent-interop protocol
@@ -113,9 +111,6 @@ Each tier above the free self-host adds HMAC-signed attestations verifiable at
 buyers can deploy without vendor-lock-in objections.
 
 <!-- mcp-name: io.github.CSOAI-ORG/agent-policy-enforcement-mcp -->
-
-
-
 
 ## Configuration
 
